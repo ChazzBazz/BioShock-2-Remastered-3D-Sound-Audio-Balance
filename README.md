@@ -6,9 +6,9 @@ game, Minerva's Den and the Protector Trials.
 - **3D sound for headphones:** every sound in the level is heard from where it is, including behind, above and below you.
   Made with [Steam Audio](https://valvesoftware.github.io/steam-audio/) by Valve.
 - **More sounds at once:** the Remaster only plays 32 sounds at the same time and drops the rest. The mod raises that to 128.
-- **Balance:** enemy voices, explosions, turrets and security bots are louder, and enemy guns fade with distance.
+- **Balance:** enemy voices, explosions, turrets and security bots are louder for clarity, and enemy guns fade with distance.
 - **Audio logs and radio calls:** every recording was measured. All logs are equally loud, and so are all radio calls.
-- **Weapons:** frag grenades and proximity mines are as heavy as a rocket. The Rivet Gun and the Burst Cell are a bit louder.
+- **Weapons:** frag grenades and proximity mines are as heavy as a rocket. The Rivet Gun and the Burst Cell are a bit louder for impact.
 - **Alpha Series scream:** the game has a scream for Alphas that are about to charge, but it never plays because of a wrong
   name in the game's files. The 2010 original has the same mistake.
 - **No distortion:** very loud moments are turned down for an instant instead of clipping.
@@ -35,8 +35,9 @@ Does not replace any game files. Everything is changed in memory while the game 
 3. Download the zip from **Releases** and put `3DSoundAndAudioBalance.asi`, `3DSoundAndAudioBalance.ini` and `phonon.dll` next
    to `Bioshock2HD.exe`
 4. Turn off Dolby Atmos, Windows Sonic, DTS and any virtual surround of your headset.
+5. HRTF audio requires using headphones with windows speakers set to stereo, set speakers to stereo in-game.
 
-With speakers, set `Surround=0`.
+With speakers, set `Surround=0` in the mod's ini.
 
 Uninstall: delete those three files.
 
@@ -59,16 +60,14 @@ In `3DSoundAndAudioBalance.ini`. Restart the game after changing something.
   speakers.
 - Evening out the logs and radio calls only works with the English voices. The mod compares the length of each recording, and
   if it's a different one, it gets a normal set level instead.
-- Don't use it together with BioShock2-Remastered-Audio-Fix (`dsound.dll`). If that is there, this mod does nothing.
 - If a game update changes something the mod relies on, the affected part does nothing. There is no message when that happens.
 
 ## Compatibility
 
-Tested together with:
+Intended to be used with:
 
-- [WheelMouseHD](https://github.com/ChazzBazz/BioShock-2-Remastered-Plasmid-Weapon-Wheels) 1.0.0
-- [PhysicsAndViewmodelFPSFix](https://github.com/ChazzBazz/BioShock-2-Remastered-Physics-Viewmodel-FPS-Fix) 1.0.0
-- Luma (HDR) and ReShade
+- The Reverb fix from PhantomThief06 at https://www.nexusmods.com/bioshock2/mods/34
+  
 
 ## Building from source
 
@@ -103,6 +102,8 @@ but it is built from the same source.
 - Noenko for the Bioshock 2 Audio Balance Fix that this mod builds on
 - Valve for Steam Audio
 - ThirteenAG for Ultimate ASI Loader
+- PhantomThief06 for the Reverb fix
+- Draugrath for inspiration from his Skyrim 3d audio mod https://www.nexusmods.com/skyrimspecialedition/mods/202095?tab=description
 
 ## Antivirus
 
