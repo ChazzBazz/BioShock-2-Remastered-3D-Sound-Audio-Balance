@@ -6,9 +6,11 @@ game, Minerva's Den and the Protector Trials.
 - **3D sound for headphones:** every sound in the level is heard from where it is, including behind, above and below you.
   Made with [Steam Audio](https://valvesoftware.github.io/steam-audio/) by Valve.
 - **More sounds at once:** the Remaster only plays 32 sounds at the same time and drops the rest. The mod raises that to 128.
-- **Balance:** enemy voices, explosions, turrets and security bots are louder for clarity, and enemy guns fade with distance.
+- **Balance:** enemy voices, explosions, turrets and security bots are louder for clarity, and enemy guns fade with
+  distance.
 - **Audio logs and radio calls:** every recording was measured. All logs are equally loud, and so are all radio calls.
-- **Weapons:** frag grenades and proximity mines are as heavy as a rocket. The Rivet Gun and the Burst Cell are a bit louder for impact.
+- **Weapons:** frag grenades and proximity mines are as heavy as a rocket. The Rivet Gun and the Burst Cell are a bit
+  louder for impact.
 - **Alpha Series scream:** the game has a scream for Alphas that are about to charge, but it never plays because of a wrong
   name in the game's files. The 2010 original has the same mistake.
 - **No distortion:** very loud moments are turned down for an instant instead of clipping.
@@ -32,12 +34,12 @@ Does not replace any game files. Everything is changed in memory while the game 
 2. Put the main `SoundMixStates.ini` of the Audio Balance Fix in
    `steamapps\common\BioShock 2 Remastered\ContentBaked\pc\System` (back up the original first). The one for Minerva's Den
    is not needed.
-3. Download the zip from **Releases** and put `3DSoundAndAudioBalance.asi`, `3DSoundAndAudioBalance.ini` and `phonon.dll` next
-   to `Bioshock2HD.exe`
-4. Turn off Dolby Atmos, Windows Sonic, DTS and any virtual surround of your headset.
-5. HRTF audio requires using headphones with windows speakers set to stereo, set speakers to stereo in-game.
+3. Download the zip from [Releases](https://github.com/ChazzBazz/BioShock-2-Remastered-3D-Sound-Audio-Balance/releases) and
+   put `3DSoundAndAudioBalance.asi`, `3DSoundAndAudioBalance.ini` and `phonon.dll` next to `Bioshock2HD.exe`
+4. For the 3D sound, use headphones and set the speakers to stereo, both in Windows and in the game's audio options.
+5. Turn off Dolby Atmos, Windows Sonic, DTS and any virtual surround of your headset.
 
-With speakers, set `Surround=0` in the mod's ini.
+If you play on speakers, set `Surround=0` in the mod's ini. Everything else still works.
 
 Uninstall: delete those three files.
 
@@ -64,10 +66,11 @@ In `3DSoundAndAudioBalance.ini`. Restart the game after changing something.
 
 ## Compatibility
 
-Intended to be used with:
+Recommended together with this mod:
 
-- The Reverb fix from PhantomThief06 at https://www.nexusmods.com/bioshock2/mods/34
-  
+- [Visual Fixes for BioShock 2 Remastered](https://www.nexusmods.com/bioshock2/mods/34) by PhantomThief06, with its Extended
+  Fixes. They fix the game's reverb, which can get far too loud or stay off for a long time. This mod doesn't change the
+  reverb, so the two work well together.
 
 ## Building from source
 
@@ -99,17 +102,21 @@ but it is built from the same source.
 ## Credits
 
 - Code written by Claude, directed/tested by a human
-- Noenko for the Bioshock 2 Audio Balance Fix that this mod builds on
-- Valve for Steam Audio
-- ThirteenAG for Ultimate ASI Loader
-- PhantomThief06 for the Reverb fix
-- Draugrath for inspiration from his Skyrim 3d audio mod https://www.nexusmods.com/skyrimspecialedition/mods/202095?tab=description
+- Noenko for the [Bioshock 2 Audio Balance Fix](https://community.pcgamingwiki.com/files/file/2783-bioshock-2-audio-balance-fix/)
+  that this mod builds on
+- Draugrath, whose Skyrim mod [BinauralX](https://www.nexusmods.com/skyrimspecialedition/mods/202095) was the inspiration for
+  the 3D sound
+- PhantomThief06 for the reverb fix in
+  [Visual Fixes for BioShock 2 Remastered](https://www.nexusmods.com/bioshock2/mods/34)
+- Valve for [Steam Audio](https://valvesoftware.github.io/steam-audio/)
+- ThirteenAG for [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader)
 
 ## Antivirus
 
-A few heuristic scanners may flag the `.asi` on VirusTotal ([scan of the 1.0.0 release](https://www.virustotal.com/gui/file/00c6ef40519badb800af89a2ed60db8e280b1ba845e699e48f8cdceebb5bd366)). This is expected for this
-kind of plugin: it hooks functions in the game's memory while it runs, which is also something malware can do. The full source
-is in this repository so you can read it or build the file yourself.
+A few heuristic scanners flag the `.asi` on VirusTotal
+([scan of the 1.0.0 release, 3/70](https://www.virustotal.com/gui/file/00c6ef40519badb800af89a2ed60db8e280b1ba845e699e48f8cdceebb5bd366)).
+This is expected for this kind of plugin: it hooks functions in the game's memory while it runs, which is also something
+malware can do. The full source is in this repository so you can read it or build the file yourself.
 
 SHA-256 of `3DSoundAndAudioBalance.asi` 1.0.0:
 
@@ -125,8 +132,8 @@ SHA-256 of `phonon.dll` (Valve's original file):
 
 ## Licence
 
-MIT, see `LICENSE`. `phonon.dll` in the release is Steam Audio by Valve, under the Apache License 2.0, see
-`SteamAudio_License.txt`.
+MIT, see [LICENSE](LICENSE). `phonon.dll` in the release is Steam Audio by Valve, under the Apache License 2.0, see
+[SteamAudio_License.txt](SteamAudio_License.txt).
 
 BioShock is a trademark of its owners. This project is not affiliated with or endorsed by them, and contains no game
 files or game code.
