@@ -25,7 +25,7 @@ Does not replace any game files. Everything is changed in memory while the game 
 - BioShock 2 Remastered, now called **BioShock 2: Legacy Edition**, **Steam version**. Tested in English. The GOG and Epic
   versions haven't been tested.
 - Not for the original 2010 version of BioShock 2.
-- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), the **32-bit (x86)** version, as `dinput8.dll`.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), the **32-bit (x86)** version, as `dinput8.dll or winmm.dll`.
 - [Bioshock 2 Audio Balance Fix](https://community.pcgamingwiki.com/files/file/2783-bioshock-2-audio-balance-fix/)
   **2.0** by Noenko. The mod builds on this ini, and its volumes were set with it installed.
 
