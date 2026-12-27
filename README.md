@@ -6,12 +6,12 @@ game, Minerva's Den and the Protector Trials.
 - **3D sound for headphones:** every sound in the level is heard from where it is, including behind, above and below you.
   Made with [Steam Audio](https://valvesoftware.github.io/steam-audio/) by Valve.
 - **More sounds at once:** the Remaster only plays 32 sounds at the same time and drops the rest. The mod raises that to 128.
-- **Balance:** enemy voices, explosions, turrets and security bots are louder for clarity, and enemy guns fade with
-  distance.
+- **Balance:** enemy voices, explosions, turrets and security bots are louder for clarity and impact, and enemy guns fade with
+  distance in a way that feels natural.
 - **Minerva's Den included:** it is balanced with the same ini as the main game, so there is no switching of inis anymore.
 - **Audio logs and radio calls:** every recording was measured. All logs are equally loud, and so are all radio calls.
 - **Weapons:** frag grenades and proximity mines are as heavy as a rocket. The Rivet Gun and the Burst Cell are a bit
-  louder for impact.
+  louder for impact. Carries over other weapon improvements from Noenko's adjustments.
 - **Alpha Series scream:** the game has a scream for Alphas that are about to charge, but it never plays because of a wrong
   name in the game's files. The 2010 original has the same mistake.
 - **No distortion:** very loud moments are turned down for an instant instead of clipping.
@@ -33,8 +33,7 @@ Does not replace any game files. Everything is changed in memory while the game 
 
 1. Install Ultimate ASI Loader next to `Bioshock2HD.exe` in `steamapps\common\BioShock 2 Remastered\Build\Final`
 2. Put the main `SoundMixStates.ini` of the Audio Balance Fix in
-   `steamapps\common\BioShock 2 Remastered\ContentBaked\pc\System`. The game has no file with that name there, so nothing gets
-   replaced. The separate ini for Minerva's Den is not needed.
+   `steamapps\common\BioShock 2 Remastered\ContentBaked\pc\System`. The separate ini for Minerva's Den is not needed.
 3. Download the zip from [Releases](https://github.com/ChazzBazz/BioShock-2-Remastered-3D-Sound-Audio-Balance/releases) and
    put `3DSoundAndAudioBalance.asi`, `3DSoundAndAudioBalance.ini` and `phonon.dll` next to `Bioshock2HD.exe`
 4. For the 3D sound, use headphones and set the speakers to stereo, both in Windows and in the game's audio options.
